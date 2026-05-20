@@ -1,0 +1,17 @@
+include LICENSE
+include README.md
+include pyproject.toml
+include package.json
+include install.json
+include tsconfig.json
+
+graft src
+graft style
+graft jupyterlab_d4n_theme/labextension
+
+# Exclude top-level scaffolding from sdist
+prune scope
+prune node_modules
+prune lib
+
+global-exclude *.py[cod] __pycache__ .DS_Store
