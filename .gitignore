@@ -220,8 +220,7 @@ ui-tests/playwright-report/
 .eslintcache
 .stylelintcache
 
-.claude/*
-!.claude/commands/
+.claude/
 
 .yarn/
 ui-tests/.yarn/
@@ -231,3 +230,6 @@ notebooks/*
 .Trash*
 .memsearch/*
 scope/*
+
+# Claude Code guidance file (local only)
+CLAUDE.md
