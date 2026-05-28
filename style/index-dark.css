@@ -11,7 +11,6 @@
 
 @import './variables-dark.css';
 
-
 /* =============================================================================
  | TOP MENU BAR — deeper navy on dark
  |===========================================================================*/
@@ -43,7 +42,9 @@
   /* fallback: invert the standard logo if dark variant isn't packaged */
 }
 
-#jp-MainLogo svg { display: none; }
+#jp-MainLogo svg {
+  display: none;
+}
 
 .lm-MenuBar-itemLabel {
   font-family: var(--jp-ui-font-family);
@@ -56,7 +57,6 @@
 .lm-MenuBar-item:hover {
   background: rgba(255, 255, 255, 0.06) !important;
 }
-
 
 /* =============================================================================
  | LEFT / RIGHT SIDEBARS
@@ -72,7 +72,7 @@
 }
 
 .jp-SideBar .lm-TabBar-tab.lm-mod-current {
-  background: #122A47;
+  background: #122a47;
   box-shadow: inset 2px 0 0 var(--d4n-teal-bright);
 }
 
@@ -83,7 +83,6 @@
 .jp-SideBar .lm-TabBar-tab.lm-mod-current .lm-TabBar-tabIcon svg [fill] {
   fill: var(--d4n-teal-bright);
 }
-
 
 /* =============================================================================
  | TAB BAR (main dock area)
@@ -96,21 +95,22 @@
 }
 
 .lm-DockPanel-tabBar .lm-TabBar-tab.lm-mod-current {
-  background: #122A47;
+  background: #122a47;
   border-top-color: var(--d4n-teal-bright);
   color: var(--d4n-paper);
 }
 
 .lm-DockPanel-tabBar .lm-TabBar-tab:not(.lm-mod-current) {
-  background: #0B1F38;
+  background: #0b1f38;
   color: var(--d4n-steel);
 }
-
 
 /* =============================================================================
  | NOTEBOOK CELL — selected / active sidebar stripe
  |===========================================================================*/
-.jp-Cell { border-radius: 6px; }
+.jp-Cell {
+  border-radius: 6px;
+}
 
 .jp-Cell.jp-mod-active.jp-mod-selected .jp-Collapser {
   background: var(--d4n-teal-bright) !important;
@@ -125,7 +125,6 @@
   font-family: var(--jp-code-font-family);
   font-weight: 500;
 }
-
 
 /* =============================================================================
  | BUTTONS — primary
@@ -144,7 +143,6 @@ button.jp-Button.jp-mod-accept {
 .jp-mod-styled.jp-mod-accept:hover {
   background: var(--d4n-teal-bright);
 }
-
 
 /* =============================================================================
  | LAUNCHER
@@ -165,9 +163,10 @@ button.jp-Button.jp-mod-accept {
 .jp-LauncherCard {
   border-radius: 10px;
   border: 1px solid var(--jp-border-color1);
-  background: #122A47;
-  transition: transform 200ms cubic-bezier(0.2, 0, 0.1, 1),
-              box-shadow 200ms cubic-bezier(0.2, 0, 0.1, 1);
+  background: #122a47;
+  transition:
+    transform 200ms cubic-bezier(0.2, 0, 0.1, 1),
+    box-shadow 200ms cubic-bezier(0.2, 0, 0.1, 1);
 }
 
 .jp-LauncherCard:hover {
@@ -175,7 +174,6 @@ button.jp-Button.jp-mod-accept {
   box-shadow: var(--jp-elevation-z4);
   border-color: var(--d4n-navy-soft);
 }
-
 
 /* =============================================================================
  | STATUS BAR
@@ -189,12 +187,11 @@ button.jp-Button.jp-mod-accept {
   border-top: 1px solid #000;
 }
 
-
 /* =============================================================================
  | DIALOGS
  |===========================================================================*/
 .jp-Dialog-content {
   border-radius: 10px;
   box-shadow: var(--jp-elevation-z8);
-  background: #122A47;
+  background: #122a47;
 }

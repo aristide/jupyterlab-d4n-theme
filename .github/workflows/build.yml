@@ -24,6 +24,11 @@ jobs:
     - name: Install node dependencies
       run: jlpm
 
+    - name: Lint the extension
+      run: |
+        set -eux
+        jlpm run lint:check
+
     - name: Build and install the extension
       run: |
         set -eux

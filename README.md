@@ -15,10 +15,10 @@ chrome, Roboto for prose, JetBrains Mono for code.
 
 Ships **two variants** registered with `ThemeManager`:
 
-| Light | Dark |
-| ----- | ---- |
-| ![Light preview](screenshots/preview-light.png) | ![Dark preview](screenshots/preview-dark.png) |
-| **Data4Now** — paper background, navy chrome | **Data4Now Dark** — ink surfaces, boosted teal & magenta |
+| Light                                           | Dark                                                     |
+| ----------------------------------------------- | -------------------------------------------------------- |
+| ![Light preview](screenshots/preview-light.png) | ![Dark preview](screenshots/preview-dark.png)            |
+| **Data4Now** — paper background, navy chrome    | **Data4Now Dark** — ink surfaces, boosted teal & magenta |
 
 ## Layout
 
@@ -87,15 +87,15 @@ jupyter labextension uninstall jupyterlab-d4n-theme
 
 ## What you get
 
-| Token group        | Mapped to                                  |
-| ------------------ | ------------------------------------------ |
-| `--jp-brand-*`     | Navy `#0F3D6E` family                      |
-| `--jp-accent-*`    | Teal `#1FA0A0` family                      |
-| `--jp-error-*`     | Magenta `#E63558` family (logo accent)     |
-| `--jp-layout-*`    | Paper / fog / mist neutrals                |
-| `--jp-ui-font-*`   | Montserrat                                 |
-| `--jp-content-*`   | Roboto                                     |
-| `--jp-code-font-*` | JetBrains Mono                             |
+| Token group        | Mapped to                              |
+| ------------------ | -------------------------------------- |
+| `--jp-brand-*`     | Navy `#0F3D6E` family                  |
+| `--jp-accent-*`    | Teal `#1FA0A0` family                  |
+| `--jp-error-*`     | Magenta `#E63558` family (logo accent) |
+| `--jp-layout-*`    | Paper / fog / mist neutrals            |
+| `--jp-ui-font-*`   | Montserrat                             |
+| `--jp-content-*`   | Roboto                                 |
+| `--jp-code-font-*` | JetBrains Mono                         |
 
 Plus chrome touches that aren't expressible via tokens alone:
 
@@ -106,15 +106,15 @@ Plus chrome touches that aren't expressible via tokens alone:
 
 ## Brand palette
 
-| Swatch | Token             | Hex       | Role                            |
-| ------ | ----------------- | --------- | ------------------------------- |
-| 🟦      | `--d4n-navy`      | `#0F3D6E` | Primary chrome, brand color 1   |
-| 🟦      | `--d4n-navy-deep` | `#082B52` | Hover/active, status bar bg     |
-| 🟩      | `--d4n-teal`      | `#1FA0A0` | Accents, active cell stripe     |
-| 🟩      | `--d4n-teal-deep` | `#167C7C` | Links, section eyebrows         |
-| 🟥      | `--d4n-magenta`   | `#E63558` | Errors, emphasis (logo wedge)   |
-| ⬛      | `--d4n-ink`       | `#0B1F38` | Dark surface base               |
-| ⬜      | `--d4n-paper`     | `#F4F6FA` | Light surface base              |
+| Swatch | Token             | Hex       | Role                          |
+| ------ | ----------------- | --------- | ----------------------------- |
+| 🟦     | `--d4n-navy`      | `#0F3D6E` | Primary chrome, brand color 1 |
+| 🟦     | `--d4n-navy-deep` | `#082B52` | Hover/active, status bar bg   |
+| 🟩     | `--d4n-teal`      | `#1FA0A0` | Accents, active cell stripe   |
+| 🟩     | `--d4n-teal-deep` | `#167C7C` | Links, section eyebrows       |
+| 🟥     | `--d4n-magenta`   | `#E63558` | Errors, emphasis (logo wedge) |
+| ⬛     | `--d4n-ink`       | `#0B1F38` | Dark surface base             |
+| ⬜     | `--d4n-paper`     | `#F4F6FA` | Light surface base            |
 
 Full token map lives in [`style/variables.css`](style/variables.css)
 (light) and [`style/variables-dark.css`](style/variables-dark.css) (dark).

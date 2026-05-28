@@ -13,7 +13,6 @@
 
 @import './variables.css';
 
-
 /* =============================================================================
  | TOP MENU BAR
  | Replace the off-the-shelf white menubar with the Data4Now navy header so
@@ -49,7 +48,9 @@
   min-width: 220px;
 }
 
-#jp-MainLogo svg { display: none; } /* hide stock Jupyter mark */
+#jp-MainLogo svg {
+  display: none;
+} /* hide stock Jupyter mark */
 
 .lm-MenuBar-itemLabel {
   font-family: var(--jp-ui-font-family);
@@ -62,7 +63,6 @@
 .lm-MenuBar-item:hover {
   background: rgba(255, 255, 255, 0.08) !important;
 }
-
 
 /* =============================================================================
  | LEFT / RIGHT SIDEBARS
@@ -91,7 +91,6 @@
   fill: var(--d4n-teal);
 }
 
-
 /* =============================================================================
  | TAB BAR (main dock area)
  |===========================================================================*/
@@ -113,7 +112,6 @@
   background: var(--d4n-paper);
   color: var(--d4n-slate);
 }
-
 
 /* =============================================================================
  | NOTEBOOK CELL — selected / active sidebar stripe
@@ -138,7 +136,6 @@
   font-weight: 500;
 }
 
-
 /* =============================================================================
  | BUTTONS — primary
  |===========================================================================*/
@@ -157,7 +154,6 @@ button.jp-Button.jp-mod-accept {
 .jp-mod-styled.jp-mod-accept:hover {
   background: var(--d4n-navy-deep);
 }
-
 
 /* =============================================================================
  | LAUNCHER — the "new tab" page
@@ -180,8 +176,9 @@ button.jp-Button.jp-mod-accept {
   border-radius: 10px;
   border: 1px solid var(--jp-border-color1);
   background: var(--d4n-white);
-  transition: transform 200ms cubic-bezier(0.2, 0, 0.1, 1),
-              box-shadow 200ms cubic-bezier(0.2, 0, 0.1, 1);
+  transition:
+    transform 200ms cubic-bezier(0.2, 0, 0.1, 1),
+    box-shadow 200ms cubic-bezier(0.2, 0, 0.1, 1);
 }
 
 .jp-LauncherCard:hover {
@@ -189,7 +186,6 @@ button.jp-Button.jp-mod-accept {
   box-shadow: var(--jp-elevation-z4);
   border-color: var(--d4n-mist);
 }
-
 
 /* =============================================================================
  | STATUS BAR
@@ -202,7 +198,6 @@ button.jp-Button.jp-mod-accept {
   font-family: var(--jp-ui-font-family);
   font-size: 11px;
 }
-
 
 /* =============================================================================
  | DIALOGS / NOTIFICATIONS

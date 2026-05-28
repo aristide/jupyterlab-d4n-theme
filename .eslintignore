@@ -1,0 +1,10 @@
+node_modules
+dist
+coverage
+**/*.d.ts
+lib
+jupyterlab_d4n_theme
+scope
+ui-tests
+.yarn
+.pnp.*
